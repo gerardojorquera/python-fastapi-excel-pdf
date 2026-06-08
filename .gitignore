@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+clientes.xlsx
+reporte_clientes.pdf
