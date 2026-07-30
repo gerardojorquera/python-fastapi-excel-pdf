@@ -8,7 +8,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.pagesizes import letter
 
 app = FastAPI()
-templates = Jinja2Templates(directory="templates")
+templates = Jinja2Templates(directory="templates") # Plantillas para renderizar HTML
 
 # Permitir CORS para que el formulario HTML pueda enviar datos
 app.add_middleware(
