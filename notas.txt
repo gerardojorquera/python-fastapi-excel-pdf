@@ -1,5 +1,10 @@
 # Probar o ejecutar la app:
 uvicorn main:app --reload
+*** Metodo para interactuar con el sitio **
+http://127.0.0.1:8000/formulario
+http://127.0.0.1:8000/docs
+http://127.0.0.1:8000/generar-reporte
+
 
 main: Es el nombre de tu archivo (main.py).
 app: Es el nombre de la variable de tu aplicación (app = FastAPI()).
